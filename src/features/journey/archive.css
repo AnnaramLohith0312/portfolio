@@ -1,0 +1,15 @@
+.archive {padding-bottom:0}
+.archive ol {list-style:none;margin:0;padding:0}
+.archive li,.archive-note {
+  display:grid;grid-template-columns:1fr 2fr 1fr;gap:24px;
+  align-items:baseline;border-top:1px solid;padding-block:28px
+}
+.archive small,.archive p a {color:var(--accent)}
+.archive h3 {margin:0;font-size:clamp(28px,3vw,44px)}
+.archive p {max-width:47ch;margin:10px 0 0}
+.archive p a {text-decoration:underline;text-underline-offset:.18em}
+.archive .text-link {justify-self:end}
+@media(max-width:850px) {
+  .archive li,.archive-note {grid-template-columns:1fr;gap:10px}
+  .archive .text-link {justify-self:start;font-size:16px}
+}

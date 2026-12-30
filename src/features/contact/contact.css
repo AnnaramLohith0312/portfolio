@@ -1,0 +1,40 @@
+.contact-anchor {display:block;scroll-margin-top:32px}
+.topics {display:flex;flex-wrap:wrap;gap:8px}
+.topics .pill {padding:10px 14px;min-height:44px}
+.topics [aria-pressed=true] {background:var(--ink);color:var(--paper)}
+.contact-copy .topic-hint {margin:24px 0}
+.contact-copy .inquiry {display:grid;gap:16px;align-items:start;margin-top:24px;border-top:1px solid var(--rule)}
+.inquiry input,.inquiry textarea {display:block;width:100%;font:400 16px/1.5 var(--font-body)}
+.inquiry textarea {background:var(--print);border:1px solid var(--ink);padding:12px;margin-top:8px;resize:vertical}
+.inquiry .pill {justify-self:start}
+.inquiry button[aria-disabled=true] {cursor:wait}
+.contact-copy .inquiry p {font-size:16px;margin:0}
+.services details {border-top:1px solid var(--ink);padding:12px 0}
+.services summary {cursor:pointer;font:var(--type-long)/1.3 var(--font-editorial);padding-block:9px;min-height:44px}
+.services details .text-link {margin-right:20px}
+.contact-copy .professional-email {overflow-wrap:anywhere;color:var(--accent);margin-top:8px;font-size:16px}
+
+.contact-album {position:relative;isolation:isolate;width:min(82%,304px);margin:18px auto 0}
+.contact-album .contact-photo {position:relative;isolation:isolate;width:100%;margin:0;transform:rotate(-3deg)}
+.contact-album::before {
+  content:"";position:absolute;inset:0;z-index:-1;transform:rotate(4deg);
+  background:var(--mint);box-shadow:var(--shadow-print)
+}
+.contact-album:has([data-topic=website])::before {background:var(--gold)}
+.contact-album:has([data-topic=ai])::before {background:var(--lilac)}
+.contact-album:has([data-topic=collaboration])::before {background:var(--orange)}
+.contact-photo img {aspect-ratio:1;object-fit:cover;box-shadow:0 0 0 12px var(--print)}
+.contact-album figcaption {margin-top:22px}
+.contact-photo[data-topic=website] img {aspect-ratio:5/4}
+.contact-photo video {width:100%;aspect-ratio:480/848;display:block;box-shadow:0 0 0 12px var(--print)}
+.contact-album:has(video) {max-width:238px}
+@media(min-width:761px){
+  #contact .split {position:relative;display:block}
+  .contact-copy {width:46%;min-height:420px}
+  .contact-album {position:absolute;top:12px;left:77%;translate:-50% 0}
+}
+@media(prefers-reduced-motion:no-preference){
+  .contact-photo img {animation:place-photo .23s var(--ease)}
+  @keyframes place-photo {from{transform:translateY(6px) rotate(2deg)}}
+}
+@media(max-width:760px){.contact-album{width:min(68%,240px);margin:32px auto}.contact-album:has(video){max-width:176px}}

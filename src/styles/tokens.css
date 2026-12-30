@@ -1,0 +1,109 @@
+/* In the Making · Phase 05. CSS variables only. No font or image requests. */
+:root {
+  --paper: #faf5e7;
+  --ink: #1c1b16;
+  --blue: #203dce;
+  --orange: #ff602f;
+  --mint: #a7e2cc;
+  --lilac: #cbbaff;
+  --gold: #ffda70;
+  --night: #171c23;
+  --band: #203bb9;
+  --print: #fffcf4;
+  --white: #ffffff;
+  --soft: #eee9df;
+  --focus: #087664;
+  --rule: #27271988;
+  --media-bg: #213375;
+  --media-label: #161722;
+  --surface: var(--paper);
+  --text: var(--ink);
+  --accent: var(--blue);
+  --action: var(--blue);
+  --on-action: var(--white);
+  --ring: var(--focus);
+  --font-name: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-editorial: Georgia, "Times New Roman", Times, serif;
+  --font-body: Arial, "Helvetica Neue", "Liberation Sans", sans-serif;
+  --font-label: "Courier New", "Liberation Mono", monospace;
+  --type-name: min(10.55vw,9.6875rem);
+  --type-heading: clamp(3rem,6.5vw,6.375rem);
+  --type-title: clamp(2.1875rem,4.4vw,4.375rem);
+  --type-long: clamp(2rem,3.55vw,3.5625rem);
+  --type-lead: clamp(1.125rem,1.5vw,1.4375rem);
+  --type-body: 1.0625rem;
+  --type-base: 1rem;
+  --type-label: .8125rem;
+  --type-caption: clamp(1rem,1.8vw,1.625rem);
+  --line-body: 1.5;
+  --line-title: 1.1;
+  --track-name: -.075em;
+  --track-title: -.055em;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --chapter: clamp(64px,7vw,112px);
+  --max: 1280px;
+  --width: 87%;
+  --columns: 12;
+  --gutter: var(--space-6);
+  --hero: 55% 45%;
+  --target: 44px;
+  --radius-print: 0;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+  --shadow-print: 1px 3px 5px #35250430,3px 14px 28px #39281725;
+  --shadow-gallery: 0 0 0 9px var(--paper),2px 12px 22px #0006;
+  --z-base: 0;
+  --z-print: 1;
+  --z-detail: 2;
+  --z-grain: 10;
+  --z-skip: 20;
+  --ratio-print: .84;
+  --ratio-gallery: 1.12;
+  --edge: 4.3%;
+  --caption-share: 15%;
+  --tilt: 5deg;
+  --tape-width: 41%;
+  --tape-fill: repeating-linear-gradient(90deg,#d7ba7f88 0 2px,#d9bf8980 2px 3px),#f7e4b780;
+  --grain: .16;
+  --seal-size: 33%;
+  --underline-width: 101%;
+  --ring-width: 3px;
+  --ring-offset: 5px;
+  --quick: 180ms;
+  --expand: 250ms;
+  --turn: 330ms;
+  --ease: ease;
+  --ease-turn: ease-out;
+  --lift: -2px;
+  --press: translateY(2px) scale(.985);
+}
+@media(max-width:970px){
+  :root { --gutter: var(--space-4); }
+}
+@media(max-width:760px){
+  :root {
+    --columns: 4;
+    --width: 88%;
+    --hero: 100%;
+    --type-name: min(23.5vw,7.1875rem);
+    --type-heading: clamp(2.625rem,11vw,4.25rem);
+    --type-title: clamp(1.8125rem,7.9vw,2.75rem);
+    --type-long: clamp(1.75rem,7.8vw,2.625rem);
+    --type-caption: clamp(1rem,4.5vw,1.375rem);
+    --type-label: .75rem;
+  }
+}
+@media(max-width:369px){
+  :root { --gutter: var(--space-3); }
+}
+@media(prefers-reduced-motion:reduce){
+  :root { --quick: 0ms; --expand: 0ms; --turn: 0ms; --lift: 0px; --press: none; }
+}

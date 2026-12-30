@@ -1,0 +1,28 @@
+.event-story .split {align-items:center;padding-block:clamp(32px,5vw,70px)}
+.stage-prints {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;justify-items:center;margin:0 4%}
+.stage-prints img {width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 32%;border:clamp(6px,.8vw,12px) solid var(--print);box-shadow:var(--shadow-print);transform:rotate(-5deg)}
+.stage-prints img+img {transform:translate(-3%,9%) rotate(5deg);object-position:50% 38%}
+.stage-prints figcaption {grid-column:1/-1;margin-top:clamp(32px,5vw,66px);font:italic 22px var(--font-editorial);text-align:center}
+.film-layout {display:grid;grid-template-columns:1.15fr 1fr;gap:8%;align-items:center}
+.event-films h2,.event-team h2 {font-size:clamp(40px,5.4vw,84px);margin:20px 0 32px}
+.film-choices {display:grid}
+.film-choices button {display:flex;align-items:center;gap:16px;padding:14px 4px;text-align:left;border-bottom:1px solid #ffffff52;font-size:18px;min-height:48px}
+.film-choices button span {margin-left:auto}
+.film-choices small {color:var(--mint)}
+.film-choices button[aria-pressed=true],.film-choices button[aria-pressed=true] small {color:var(--gold);font-weight:bold}
+#event-player {width:min(100%,360px,39svh);margin:auto}
+#event-player video {width:100%;aspect-ratio:9/16;display:block;background:black;outline:6px solid var(--print)}
+#event-player video:focus-visible {outline-color:var(--gold)}
+#event-player figcaption {margin-top:22px;min-height:4.5em;line-height:1.5}
+.event-team>a {display:block}
+.event-team .event-photo {margin:0}
+.event-team .actions {margin-top:28px}
+@media(max-width:760px){
+  .stage-prints {margin-block:30px 8px}
+  .film-layout {grid-template-columns:100%;gap:32px}
+  .film-choices {grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}
+  .film-choices button {font-size:16px;gap:7px;padding:10px 0}
+  .film-choices button span {display:none}
+  .film-choices button[aria-pressed=true] {text-decoration:underline;text-underline-offset:4px}
+  #event-player {width:min(86%,320px)}
+}
